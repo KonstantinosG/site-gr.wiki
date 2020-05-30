@@ -63,5 +63,5 @@ Your map code goes here
 
 ## Χρήσιμοι σύνδεσμοι
 Οι παρακάτω σύνδεσμοι χρησιμοποιήθηκαν για την ανεύρεση πληροφοριών και την υλοποίηση και εισαγωγή των χαρτών στη σελίδα του τμήματος.
- - [Οδηγίες για jekyll-leaflet[(https://davidjvitale.com/tech/jekyll-leaflet/getting-started/)
+ - [Οδηγίες για jekyll-leaflet](https://davidjvitale.com/tech/jekyll-leaflet/getting-started/)
  - [Leaflet map style](https://leaflet-extras.github.io/leaflet-providers/preview/)
